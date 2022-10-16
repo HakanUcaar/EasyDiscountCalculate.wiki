@@ -1,5 +1,5 @@
 # Satış Belgesi(Sepet) Nedir?
-Satılmak üzere olan ürünlerin listesinin olduğu belge. Alıcı tarafından bakarsak satınalmak istediğiniz ürünlerin listesinin olduğu belge. Bu belge bir kaç elemandan oluşmaktadır.
+Faturası kesilmek üzere olan ürünlerin listesinin olduğu belge. Alıcı tarafından bakarsak satınalmak istediğiniz ürünlerin listesinin olduğu belge. Bu belge bir kaç elemandan oluşmaktadır.
 
 **Document :** Satış belgesi (sepet) 
 
