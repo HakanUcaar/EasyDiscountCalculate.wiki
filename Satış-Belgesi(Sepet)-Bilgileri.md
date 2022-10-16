@@ -37,9 +37,4 @@ Satılmak üzere olan ürünlerin listesinin olduğu belge. Alıcı tarafından 
         public BusinessPartner BusinessPartner { get; set; } = new BusinessPartner();
         public List<DocumentLine> Lines { get; set; } = new List<DocumentLine>();
     }
-
-
-
-
-
 ``` 
