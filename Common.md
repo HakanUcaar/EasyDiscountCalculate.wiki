@@ -1,0 +1,1 @@
+Sistemin genelinde kullanılan classların tanımlandığı yer
