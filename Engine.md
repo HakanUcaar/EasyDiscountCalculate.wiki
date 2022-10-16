@@ -1,0 +1,1 @@
+Hesaplama işlemlerinin yapıldığı yer
