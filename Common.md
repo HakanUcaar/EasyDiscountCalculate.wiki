@@ -1,6 +1,6 @@
 Sistemin genelinde kullanılan classların tanımlandığı yer
 ## BusinessPartner
-``` charp
+``` csharp
     public class BusinessPartner : IBusinessPartner
     {
         public string Name { get; set; }
@@ -9,14 +9,14 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ``` 
 ## Item
-``` charp
+``` csharp
     public class Item : IItem
     {
         public string Category { get; set; }
     }
 ```
 ## DocumentLine
-``` charp
+``` csharp
     public class DocumentLine : IDocumentLine
     {
         public double Discount { get; set; }
@@ -27,7 +27,7 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ``` 
 ## Document
-``` charp
+``` csharp
     public class Document : IDocument
     {
         public DateTime DocDate { get; set; } = DateTime.Now;
@@ -36,3 +36,30 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
         public List<DocumentLine> Lines { get; set; } = new List<DocumentLine>();
     }
 ``` 
+## Discount
+``` csharp
+    public class Discount : AbstractDiscountValidator<Discount>,IDiscount
+    {
+        public DiscountType Type { get; set; }
+        public DomainType Domain { get; set; }
+        public double DiscountValue { get; set; }
+        public double TriggerValue { get; set; }
+        public double EffectedValue { get; set; }
+
+        public Discount(IDocument document) : base(document)
+        {
+        }
+
+        public override ValidationResult Validate()
+        {
+            Fails.Clear();
+            foreach (var item in Rules)
+            {
+                Fails.Add(item.Validate(this));
+            }
+
+            ValidationResult oValid = new ValidationResult(Fails);
+            return oValid;
+        }
+    }
+```
