@@ -3,6 +3,8 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
 
 Satış yapılan gerçek kişi yada kurum class
 
+**Name :** Kurum veya gerçek kişi ismi
+
 ``` csharp
     public class BusinessPartner : IBusinessPartner
     {
@@ -24,6 +26,15 @@ Satışı yapılan ürün bilgilerinin tanımlandığı class
 ## DocumentLine
 
 Satış belgesindeki ürün bilgilerinin tanımlandığı class
+**Discount :** Uygulanacak indirim miktarını ifade etmektedir. Bu miktar yüzdesel de olabilir bir ölçü birimi cinsinden de olabilir. Bir belgede yüzde olarak temsil edilirken başka bir belge için adet de olabilir. Bu projede tutarsal hesaplamalar da kullanılmak üzere yüzdesel olarak alınmıştır.
+
+**Quantity :** Ürün miktarı
+
+**Price :** Ürün fiyatı
+
+**LineTotal :** Ürün fiyatı * Ürün miktarı
+
+**Item :** Ürün ile ilgili verilen tutulduğu class
 
 ``` csharp
     public class DocumentLine : IDocumentLine
@@ -39,6 +50,11 @@ Satış belgesindeki ürün bilgilerinin tanımlandığı class
 
 Satış belgesi(sepet) class
 
+DocDate : Belge tarihi
+DocTotal : Belgeyi oluşturan her bir satırının toplam tutarı
+BusinessPartner : Kurum veya gerçek kişi bilgilerinin olduğu class
+Lines : Belgeyi oluşturan satırlar
+
 ``` csharp
     public class Document : IDocument
     {
@@ -51,6 +67,10 @@ Satış belgesi(sepet) class
 ## Discount
 
 İndirim uygulamak için gerekli olan metadataların tanımlandığı class
+Type : 
+Domain :
+TriggerValue :
+EffectedValue :
 
 ``` csharp
     public class Discount : AbstractDiscountValidator<Discount>,IDiscount
