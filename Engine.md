@@ -1,5 +1,13 @@
 Hesaplama işlemlerinin yapıldığı yer
 
+**Akış**
+
+![flow](https://github.com/HakanUcaar/EasyDiscountCalculate/blob/main/imgs/WorkFlow.png)
+
+**Zincirleme Akış**
+
+![flowChain](https://github.com/HakanUcaar/EasyDiscountCalculate/blob/main/imgs/WorkFlowChain.png)
+
 ## Validation
 ### AbstractDiscountRule
 ``` csharp
