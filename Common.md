@@ -50,10 +50,13 @@ Satış belgesindeki ürün bilgilerinin tanımlandığı class
 
 Satış belgesi(sepet) class
 
-DocDate : Belge tarihi
-DocTotal : Belgeyi oluşturan her bir satırının toplam tutarı
-BusinessPartner : Kurum veya gerçek kişi bilgilerinin olduğu class
-Lines : Belgeyi oluşturan satırlar
+**DocDate :** Belge tarihi
+
+**DocTotal :** Belgeyi oluşturan her bir satırının toplam tutarı
+
+**BusinessPartner :** Kurum veya gerçek kişi bilgilerinin olduğu class
+
+**Lines :** Belgeyi oluşturan satırlar
 
 ``` csharp
     public class Document : IDocument
@@ -67,10 +70,14 @@ Lines : Belgeyi oluşturan satırlar
 ## Discount
 
 İndirim uygulamak için gerekli olan metadataların tanımlandığı class
-Type : 
-Domain :
-TriggerValue :
-EffectedValue :
+
+**Type :**
+
+**Domain :**
+
+**TriggerValue :**
+
+**EffectedValue :**
 
 ``` csharp
     public class Discount : AbstractDiscountValidator<Discount>,IDiscount
