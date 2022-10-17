@@ -1,5 +1,8 @@
 Sistemin genelinde kullanılan classların tanımlandığı yer
 ## BusinessPartner
+
+Satış yapılan gerçek kişi yada kurum class
+
 ``` csharp
     public class BusinessPartner : IBusinessPartner
     {
@@ -9,6 +12,9 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ``` 
 ## Item
+
+Satışı yapılan ürün bilgilerinin tanımlandığı class
+
 ``` csharp
     public class Item : IItem
     {
@@ -16,6 +22,9 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ```
 ## DocumentLine
+
+Satış belgesindeki ürün bilgilerinin tanımlandığı class
+
 ``` csharp
     public class DocumentLine : IDocumentLine
     {
@@ -27,6 +36,9 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ``` 
 ## Document
+
+Satış belgesi(sepet) class
+
 ``` csharp
     public class Document : IDocument
     {
@@ -37,6 +49,9 @@ Sistemin genelinde kullanılan classların tanımlandığı yer
     }
 ``` 
 ## Discount
+
+İndirim uygulamak için gerekli olan metadataların tanımlandığı class
+
 ``` csharp
     public class Discount : AbstractDiscountValidator<Discount>,IDiscount
     {
